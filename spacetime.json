@@ -1,0 +1,8 @@
+{
+  "database": "lesagesinger",
+  "module-path": "./spacetimedb",
+  "server": "local",
+  "generate": [
+    { "language": "typescript", "out-dir": "./client/src/bindings" }
+  ]
+}

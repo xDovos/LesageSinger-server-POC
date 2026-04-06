@@ -1,6 +1,10 @@
 # LesageSinger
 
-Small POC project for LesageSinger for the Video Recommendation backend server. this doesn't include the client but i can help add stdb into an existing project. it is just a few clicks.
+Small POC project for LesageSinger for the Video Recommendation backend server. this doesn't include the client but i can help add stdb into an existing client project. it is just a few clicks. 
+
+server language support are TS/rust/c#/c++ (rust is the native language)
+
+client language support are TS/rust/c#/Unity/Godot
 
 ## Build and Publish
 
